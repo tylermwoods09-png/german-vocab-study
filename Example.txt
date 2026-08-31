@@ -1,0 +1,132 @@
+der Hund
+the dog
+die Katze
+the cat
+das Pferd
+the horse
+der Hund
+the dog
+das Abenteuer
+adventure
+das Böse
+evil
+die Einleitung (-en)
+introduction
+die Fähigkeit (-en)
+ability, skill
+die Fee (-n)
+fairy
+gegensätzlich
+opposite (adj.)
+das Geheimnis (-se)
+secret
+giftig
+poisonous
+handeln von
+to be about (to deal with)
+Es handelt von (Dativ)
+It is about...
+die Hauptfigur (-en)
+main character (protagonist)
+der Hauptteil (-e)
+main part (body text)
+der Held (-e)
+hero (male)
+die Heldin (-nen)
+hero (female)
+die Hexe (-n)
+witch
+der Hexer
+warlock (witcher)
+der König (-e)
+king
+die Königin (-nen)
+queen
+das Märchen
+fairy tale
+der Prinz (-en)
+prince
+die Prinzessin (-nen)
+princess
+eine Prüfung bestehen
+to pass a test
+Ich habe es bestanden!
+I passed!
+der Schluss (-e)
+end (conclusion)
+übernatürliche Kraft
+supernatural power
+unbestimmt
+indefinite (vague)
+der Zauberer
+magician (male wizard/sorcerer)
+die Zauberin (-nen)
+magician (female wizard/sorceress)
+der Zauberspruch (-¨e)
+magic spell
+aufschneiden (schnitt auf, hat aufgeschnitten)
+to cut open
+begegnen (begegnete, ist begegnet)
+to encounter (meet)
+holen (holte, hat geholt)
+to get (fetch)
+der Jäger
+hunter (male)
+die Jägerin (-nen)
+huntress (female)
+pflücken (pflückte, hat gepflückt)
+to pick (pluck)
+der Stein (-e)
+stone (rock)
+vereint
+united
+verkleidet
+disguised
+bewachen (bewachte, hat bewacht)
+to guard (watch over)
+die Burg (-en)
+fortress
+der Drache (-n)
+dragon
+das Einhorn (-¨er)
+unicorn
+das Fantasiewesen (-)
+fantasy creature
+der Feind (-e)
+enemy
+das Feuer (-)
+fire
+das Handwerk (-e)
+craft
+das Mittelalter
+Middle Ages
+der Räuber (-)
+robber (male)
+die Räuberin (-nen)
+robber (female)
+der Ritter (-)
+knight (male)
+die Ritterin (-nen)
+knight (female)
+die Rolle (-n)
+role
+die Sage (-n)
+legend (saga)
+der Schatz (-¨e)
+treasure
+das Schloss (-¨er)
+castle
+das Schwert (-er)
+sword
+das Turnier (-e)
+tournament
+sich verkleiden (verkleidete, hat sich verkleidet)
+to dress up (disguise oneself)
+der Bösewicht (-e)
+villain
+der Hof (-¨e)
+court (also: courtyard)
+besiegen (besiegte, hat besiegt)
+to defeat
+die Hochzeit (-en)
+wedding

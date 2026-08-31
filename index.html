@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>German Vocab Study</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div>
+        <p class="eyebrow">GERMAN • VOCAB STUDY</p>
+        <h1>Deutsch Deck</h1>
+        <p class="subtitle">Upload your vocabulary and turn it into interactive study cards.</p>
+      </div>
+      <button id="themeBtn" class="icon-btn" title="Toggle dark mode">☾</button>
+    </header>
+
+    <section class="panel upload-panel">
+      <h2>1. Load vocabulary</h2>
+      <p>Use a TXT file with German and English on alternating lines:</p>
+      <pre>der Apfel
+the apple
+das Haus
+the house</pre>
+      <div class="upload-row">
+        <label class="file-label">
+          <input id="fileInput" type="file" accept=".txt,text/plain">
+          <span>Choose TXT file</span>
+        </label>
+        <button id="loadSampleBtn" class="secondary">Use sample</button>
+      </div>
+      <p id="fileStatus" class="status">No vocabulary loaded.</p>
+    </section>
+
+    <section id="studySection" class="panel hidden">
+      <div class="deck-head">
+        <div>
+          <h2>2. Study</h2>
+          <p id="deckInfo"></p>
+        </div>
+        <button id="shuffleBtn" class="secondary">🔀 Shuffle</button>
+      </div>
+
+      <nav class="tabs" aria-label="Study mode">
+        <button class="tab active" data-mode="cards">Flash Cards</button>
+        <button class="tab" data-mode="choice">Multiple Choice</button>
+        <button class="tab" data-mode="typing">Type Answer</button>
+      </nav>
+
+      <div class="progress-wrap">
+        <div class="progress-line">
+          <span id="progressText">Card 1 of 1</span>
+          <span id="scoreText">Known: 0</span>
+        </div>
+        <div class="progress"><div id="progressBar"></div></div>
+      </div>
+
+      <div id="cardsMode" class="mode">
+        <button id="flashcard" class="flashcard" aria-label="Flip card">
+          <div class="card-inner">
+            <div class="card-face card-front">
+              <span class="label">GERMAN</span>
+              <strong id="frontWord">—</strong>
+              <small>Click to flip</small>
+            </div>
+            <div class="card-face card-back">
+              <span class="label">ENGLISH</span>
+              <strong id="backWord">—</strong>
+              <small>Click to flip back</small>
+            </div>
+          </div>
+        </button>
+        <div class="controls">
+          <button id="prevBtn" class="secondary">← Previous</button>
+          <button id="practiceBtn" class="danger">Need Practice</button>
+          <button id="knownBtn" class="success">✓ Know It</button>
+          <button id="nextBtn" class="primary">Next →</button>
+        </div>
+      </div>
+
+      <div id="choiceMode" class="mode hidden">
+        <div class="question-card">
+          <span class="label">WHAT DOES THIS MEAN?</span>
+          <h3 id="choiceQuestion">—</h3>
+          <div id="choiceOptions" class="options"></div>
+          <p id="choiceFeedback" class="feedback"></p>
+          <button id="choiceNext" class="primary">Next Question →</button>
+        </div>
+      </div>
+
+      <div id="typingMode" class="mode hidden">
+        <div class="question-card">
+          <span class="label">TYPE THE ENGLISH</span>
+          <h3 id="typingQuestion">—</h3>
+          <input id="typingInput" class="answer-input" autocomplete="off" placeholder="Type the English translation">
+          <div class="controls">
+            <button id="checkTyping" class="primary">Check</button>
+            <button id="typingNext" class="secondary">Next →</button>
+          </div>
+          <p id="typingFeedback" class="feedback"></p>
+        </div>
+      </div>
+
+      <div class="bottom-actions">
+        <button id="resetBtn" class="secondary">Reset Progress</button>
+        <button id="clearBtn" class="secondary">Clear Deck</button>
+      </div>
+    </section>
+
+    <section id="emptyState" class="panel empty">
+      <div class="empty-icon">📚</div>
+      <h2>Ready to study?</h2>
+      <p>Upload a German vocabulary TXT file above to get started.</p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

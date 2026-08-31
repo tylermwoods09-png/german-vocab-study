@@ -1,0 +1,4 @@
+Prompt to give it:
+"I'm going to paste a list of German vocabulary words with their English meanings. Reformat it into a clean study list: German word on one line, English meaning directly below it, no dashes, no commas connecting them, no blank lines in between pairs. Just the German term then its English meaning stacked, pair after pair, for every word I give you."
+
+copy and paste a quizlet list and put into claude with that prompt. Then take the words and make a .txt file with them and put them into the CHOOSE TXT FILE button
